@@ -50,5 +50,25 @@ button {
 ابدأ الآن
 </button>
 </main>
-</body>
+<div id="login-page" style="display:none; padding:30px; text-align:center; direction:rtl;">
+  <h1>مرحباً بك في DOOK</h1>
+  <p>سجّل دخولك للمتابعة</p>
+
+  <input type="email" placeholder="البريد الإلكتروني"
+  style="padding:12px; width:90%; margin:10px;">
+
+  <input type="password" placeholder="كلمة المرور"
+  style="padding:12px; width:90%; margin:10px;">
+
+  <button onclick="alert('أهلاً بك في DOOK')"
+  style="padding:12px 30px; background:#2563eb; color:white; border:0; border-radius:8px;">
+  تسجيل الدخول
+  </button>
+</div>
+
+<script>
+document.querySelector('button')?.addEventListener('click', function() {
+  document.getElementById('login-page').style.display = 'block';
+});
+</script></body>
 </html>
